@@ -1,0 +1,23 @@
+# CPU-only PyTorch build (no NVIDIA GPU on the dev machine)
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# PDF extraction
+pdfplumber==0.11.11
+
+# LangChain (RetrievalQA lives in langchain-classic in LangChain 1.x)
+langchain-classic==1.1.0
+langchain-text-splitters==1.2.0
+langchain-ollama==1.2.0
+langchain-chroma==1.2.0
+
+# Vector store
+chromadb==1.5.9
+
+# Reranker
+sentence-transformers==6.3.0
+torch==2.15.0
+
+# Tables and UI
+pandas==3.1.1
+tabulate==0.10.0
+streamlit==1.67.0
