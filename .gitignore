@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local secrets
+.env
+.streamlit/secrets.toml
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Generated vector store (rebuilt by the notebook)
+chroma_db/
+
+# Course handout (not mine to redistribute)
+HW 5 Deliverables.pdf
