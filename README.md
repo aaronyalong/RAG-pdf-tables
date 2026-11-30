@@ -19,6 +19,12 @@ pip install jupyter ipykernel
 
 Then open `RAG_PDF_TABLES.ipynb` and run the cells from the top. The setup section installs the pinned dependencies.
 
+After that, the web app runs with:
+
+```bash
+streamlit run app.py
+```
+
 ## Data
 
 `data/nvidia_q3_fy2027_press_release.pdf` is NVIDIA's third quarter fiscal 2027 earnings press release, saved from the company's investor relations site.
