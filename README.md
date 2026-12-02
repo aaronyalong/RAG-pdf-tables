@@ -1,7 +1,5 @@
 # RAG over PDFs with Tables
 
-A retrieval-augmented generation pipeline that answers questions about a PDF containing text and financial tables, using a local LLM. Coursework for CMPE 259 (HW 5).
-
 Everything lives in `RAG_PDF_TABLES.ipynb`: the notebook writes the Python modules, runs them, and shows the results.
 
 ## Stack
